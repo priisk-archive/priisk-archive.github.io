@@ -717,8 +717,8 @@ body .first-entry:hover {
     color: var(--accent-text) !important;
     text-decoration: none !important;
     font-weight: 400 !important;
-}
+   
 /* Оранжевый логотип только на главной */
-body:not(.list) .logo a {
+body.list .logo a {
     color: #ff9800 !important;
 }
