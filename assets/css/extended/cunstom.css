@@ -715,3 +715,7 @@ body .first-entry:hover {
 .home-page-logo a {
     color: var(--accent-text) !important;
 }
+/* Оранжевый только на главной */
+body .main .home-logo-link {
+    color: var(--accent-text) !important;
+}
