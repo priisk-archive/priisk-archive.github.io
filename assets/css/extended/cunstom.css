@@ -717,13 +717,4 @@ body .first-entry:hover {
     color: var(--accent-text) !important;
     text-decoration: none !important;
     font-weight: 400 !important;
-   
-/* ЖЕСТКОЕ РЕШЕНИЕ: Оранжевый только для ссылки, ведущей на корень сайта */
-.header .logo a[href$="/"] {
-    color: #ff9800 !important;
-}
-
-/* ЖЕСТКОЕ РЕШЕНИЕ: Белый для всех остальных ссылок */
-.header .logo a:not([href$="/"]) {
-    color: var(--primary) !important;
-}
+ 
