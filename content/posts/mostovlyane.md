@@ -157,7 +157,7 @@ draft: false
 <hr class="line-solid">
 <div style="height: 20px;"></div>
 
-**Связанные источники и публикации**
+<span class="accent-text">Связанные источники и публикации</span>
 <div style="height: 20px;"></div>
 
 [Ссылка на выпуск газеты «Екатеринбургская неделя» № 1 , 5 января 1883 г. на сайте Библиотеки Белинского.](https://elib.uraic.ru/handle/123456789/4988)
