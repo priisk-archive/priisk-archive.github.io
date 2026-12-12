@@ -179,8 +179,6 @@ draft: false
 
 <hr class="line-solid">
 <div style="height: 20px;"></div>
-<hr class="line-solid">
-<div style="height: 20px;"></div>
 
 При подготовке текста этой публикации технологии искусственного интеллекта не использовались.
 
