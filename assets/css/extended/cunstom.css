@@ -711,8 +711,8 @@ body .first-entry:hover {
     border-bottom: none !important;         /* Убираем нижнюю линию */
     font-weight: 400 !important;            /* Убираем жирность (возвращаем тонкий шрифт) */
 }
-
-/* Оранжевый только на главной */
-body .main .home-logo-link {
-    color: var(--accent-text) !important;
+/* ЖЕСТКОЕ ИСПРАВЛЕНИЕ: Делаем логотип обычного цвета на страницах поиска и указателей */
+body.list .header .logo a,
+body.search .header .logo a {
+    color: var(--primary) !important;
 }
