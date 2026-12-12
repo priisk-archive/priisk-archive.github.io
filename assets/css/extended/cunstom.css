@@ -725,7 +725,7 @@ body .header .logo a:focus {
 /* Красим линию в акцентный цвет */
 hr.line-solid {
     border: none !important;
-    height: 2px !important;
+    height: 1px !important;
     background-color: var(--accent-text) !important;
     opacity: 1 !important;
 }
