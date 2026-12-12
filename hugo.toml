@@ -42,4 +42,4 @@ defaultContentLanguage = "ru"
   archive_code = 'archive-codes' # Шифры дел
   
 [params.fuseOpts]
-  threshold = 0.1
+  threshold = 0.2
