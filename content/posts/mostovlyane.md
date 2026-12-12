@@ -149,7 +149,7 @@ draft: false
 <div style="height: 20px;"></div>
 
 Вот уж доподлинно, что сапожник всегда без сапог.
-<div style="height: 20px;"></div>
+<div style="height: 40px;"></div>
 
 Н. С.
 <div style="height: 40px;"></div>
