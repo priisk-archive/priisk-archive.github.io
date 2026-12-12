@@ -719,6 +719,6 @@ body .first-entry:hover {
     font-weight: 400 !important;
    
 /* Оранжевый логотип только на главной */
-body.list .logo a {
+.home .logo a {
     color: #ff9800 !important;
 }
