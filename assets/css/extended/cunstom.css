@@ -716,3 +716,8 @@ body.list .header .logo a,
 body.search .header .logo a {
     color: var(--primary) !important;
 }
+/* Эффект при наведении на логотип */
+.header .logo a:hover {
+    color: var(--accent-text) !important;
+    transition: color 0.2s ease !important;
+}
