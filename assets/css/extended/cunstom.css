@@ -717,7 +717,8 @@ body.search .header .logo a {
     color: var(--primary) !important;
 }
 /* Эффект при наведении на логотип */
-.header .logo a:hover {
+body .header .logo a:hover,
+body .header .logo a:focus {
     color: var(--accent-text) !important;
-    transition: color 0.2s ease !important;
+    text-decoration: none !important;
 }
