@@ -718,3 +718,7 @@ body .first-entry:hover {
     text-decoration: none !important;
     font-weight: 400 !important;
 }
+/* Оранжевый логотип только на главной */
+body:not(.list) .logo a {
+    color: #ff9800 !important;
+}
