@@ -152,10 +152,10 @@ draft: false
 <div style="height: 20px;"></div>
 
 Н. С.
-<div style="height: 20px;"></div>
+<div style="height: 40px;"></div>
 
 <hr class="line-solid">
-<div style="height: 50px;"></div>
+<div style="height: 40px;"></div>
 
 **Связанные источники и публикации**
 <div style="height: 20px;"></div>
@@ -175,13 +175,13 @@ draft: false
 Государственный архив Свердловской области.
 ГАСО. Ф. 18. Оп. 1. Д. 623. 
 План деревни Малая Мостовка Верх-Исетской волости Екатеринбургского уезда (материалы комитета по оказанию помощи беженцам). 1903 г., на 1 листе.
-<div style="height: 50px;"></div>
+<div style="height: 40px;"></div>
 
 <hr class="line-solid">
-<div style="height: 50px;"></div>
+<div style="height: 40px;"></div>
 
 При подготовке текста этой публикации технологии искусственного интеллекта не использовались.
 
-<div style="height: 50px;"></div>
+<div style="height: 40px;"></div>
 <hr class="line-solid">
 
