@@ -25,7 +25,7 @@
                 {{- else if hasPrefix site.Params.label.iconSVG "<svg" }}
                     {{ site.Params.label.iconSVG | safeHTML }}
                 {{- end -}}
-                <span {{ if .IsHome }}style="color: #ff9800 !important;"{{ end }}>{{- $label_text -}}</span>
+                <span {{- $label_text -}}</span>
             </a>
             {{- end }}
 
