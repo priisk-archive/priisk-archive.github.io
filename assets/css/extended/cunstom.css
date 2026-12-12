@@ -710,8 +710,3 @@ body .first-entry:hover {
     text-decoration: none !important;       /* Убираем подчеркивание */
     border-bottom: none !important;         /* Убираем нижнюю линию */
     font-weight: 400 !important;            /* Убираем жирность (возвращаем тонкий шрифт) */
-
-/* Делаем логотип акцентным цветом ТОЛЬКО на главной странице */
-body.list .header .logo a {
-    color: var(--accent-text) !important;
-}
