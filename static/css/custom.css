@@ -31,3 +31,7 @@
     padding: 1.5rem !important;
     margin-bottom: 1rem !important;
 }
+/* Делаем название сайта оранжевым ТОЛЬКО на титульной странице */
+body.home .logo a {
+    color: #ff9800 !important; /* Здесь можно поменять цвет на любой другой */
+}
