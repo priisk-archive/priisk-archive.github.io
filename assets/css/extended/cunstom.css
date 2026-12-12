@@ -729,3 +729,8 @@ hr.line-solid {
     background-color: var(--accent-text) !important;
     opacity: 1 !important;
 }
+/* Акцентный цвет для выделенной строки в тексте */
+.accent-text {
+    color: var(--accent-text) !important;
+    font-weight: 500 !important; /* Можно убрать, если не нужно делать текст чуть жирнее */
+}
