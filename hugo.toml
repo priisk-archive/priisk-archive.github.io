@@ -40,3 +40,6 @@ defaultContentLanguage = "ru"
   source = 'sources'      # Типы источников
   occupation = 'occupations'    # Профессии и занятия
   archive_code = 'archive-codes' # Шифры дел
+  
+[params.fuseOpts]
+  threshold = 0.2
