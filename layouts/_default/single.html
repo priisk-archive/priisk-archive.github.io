@@ -26,7 +26,7 @@
 
     {{ with .Params.surnames }}
     <div class="tag-group" style="display: flex; align-items: flex-start; flex-wrap: wrap; gap: 0.5rem;">
-        <strong style="white-space: nowrap; margin-right: 0.5rem; line-height: 1.5;">Люди:</strong>
+        <strong style="white-space: nowrap; margin-right: 0.5rem; line-height: 1.5;">Фамилии:</strong>
         {{ range (sort .) }}<a href="{{ "/surnames/" | relURL }}{{ . | urlize }}/" class="tag-pill">{{ . }}</a>{{ end }}
     </div>
     {{ end }}
