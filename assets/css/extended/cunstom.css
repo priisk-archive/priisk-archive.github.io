@@ -717,4 +717,19 @@ body .first-entry:hover {
     color: var(--accent-text) !important;
     text-decoration: none !important;
     font-weight: 400 !important;
- 
+ /* 1. Делаем оранжевым ТОЛЬКО на титульной странице (по точному адресу) */
+a[href="https://priisk-archive.github.io/"] {
+    color: #ff9800 !important; /* Яркий оранжевый для темной темы */
+}
+
+/* 2. Делаем его более тусклым (коричневым) для светлой темы */
+:root[data-theme="light"] a[href="https://priisk-archive.github.io/"] {
+    color: #cc5500 !important; /* Тусклый коричнево-оранжевый */
+}
+
+/* 3. Возвращаем белый цвет (или стандартный) для всех остальных страниц */
+a[href*="/search/"], 
+a[href*="/indicators/"],
+a[href*="/posts/"] {
+    color: var(--primary) !important; 
+}
