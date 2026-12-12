@@ -710,3 +710,8 @@ body .first-entry:hover {
     text-decoration: none !important;       /* Убираем подчеркивание */
     border-bottom: none !important;         /* Убираем нижнюю линию */
     font-weight: 400 !important;            /* Убираем жирность (возвращаем тонкий шрифт) */
+   
+   /* Делаем логотип акцентным ТОЛЬКО на главной странице */
+.home-page-logo a {
+    color: var(--accent-text) !important;
+}
