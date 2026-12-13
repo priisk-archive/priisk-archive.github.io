@@ -793,3 +793,7 @@ main ul, main ol, .footer ul {
     content: none !important;
     display: none !important;
 }
+/* Жестко скрываем лишний блок от темы в подвале, который создает точку */
+footer.footer > span {
+    display: none !important;
+}
