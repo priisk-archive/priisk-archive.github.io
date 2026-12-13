@@ -20,3 +20,10 @@
         </div>
     </div>
 </footer>
+<script>
+    let theme = localStorage.getItem('pref-theme') || 'auto';
+    if (theme === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        theme = 'dark';
+    }
+    document.documentElement.dataset.theme = theme;
+</script>
