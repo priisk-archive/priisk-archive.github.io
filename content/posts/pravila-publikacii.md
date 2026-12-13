@@ -50,11 +50,12 @@ draft: false
 
 <hr class="line-solid">
 <div style="height: 20px;"></div>
-
 <span class="accent-text">Связанные источники и публикации</span>
 <div style="height: 20px;"></div>
 
-[«Методические рекомендации по публикации архивных документов в печатном виде» (Росархив, ВНИИДАД. – М., 2022) на сайте Федерального архивного агентства.](https:////archives.gov.ru/documents/methodics/2022-recommendations-publikation.shtml)
+<div class="my-mono-font">
+  <div>[«Методические рекомендации по публикации архивных документов в печатном виде» (Росархив, ВНИИДАД. – М., 2022) на сайте Федерального архивного агентства.](https:////archives.gov.ru/documents/methodics/2022-recommendations-publikation.shtml)</div>
+</div>
 <div style="height: 20px;"></div>
 
 <hr class="line-solid">
