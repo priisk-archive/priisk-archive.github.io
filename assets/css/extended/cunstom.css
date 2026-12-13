@@ -777,3 +777,19 @@ main ul, main ol, .footer ul {
     flex-direction: column !important;
     align-items: center !important;
 }
+/* Убираем все маркеры и точки в основном контенте */
+.main ul, 
+.main ol, 
+.main li,
+.main .post-content li,
+.main .post-content ul {
+    list-style: none !important;
+    list-style-type: none !important;
+}
+
+/* Убираем точки, которые могут быть нарисованы через CSS ::before */
+.main li::before,
+.main li::marker {
+    content: none !important;
+    display: none !important;
+}
