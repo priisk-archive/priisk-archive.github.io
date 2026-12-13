@@ -12,6 +12,22 @@ defaultContentLanguage = "ru"
 [params.assets]
   disableFingerprinting = true
 
+  [[params.socialIcons]]
+  name = "vk"
+  url = "https://vk.com/apriisk"
+
+  [[params.socialIcons]]
+  name = "telegram"
+  url = "https://t.me/apriisk"
+
+[[params.socialIcons]]
+  name = "link"
+  url = "https://forum.vgd.ru/?f=10735"
+
+[[params.socialIcons]]
+  name = "link"
+  url = "https://familio.org/users/866317ec-50c4-4f15-ab4f-a64a2910f6e1"
+
 [outputs]
   home = ["HTML", "RSS", "JSON"]
 
