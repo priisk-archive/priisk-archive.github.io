@@ -749,3 +749,24 @@ hr.line-solid {
     list-style-type: none !important;
     list-style: none !important;
 }
+/* ЖЕСТКОЕ УДАЛЕНИЕ ТОЧКИ В ПОДВАЛЕ */
+.footer::before,
+.footer::after,
+.footer-inner::before,
+.footer-inner::after,
+.footer-socials::before,
+.footer-socials::after {
+    content: none !important;
+    display: none !important;
+}
+
+/* На всякий случай убираем маркеры у любых списков внутри подвала */
+.footer ul,
+.footer li,
+.footer-inner > ul,
+.footer-inner > li {
+    list-style: none !important;
+    list-style-type: none !important;
+    padding-left: 0 !important;
+    margin-left: 0 !important;
+}
