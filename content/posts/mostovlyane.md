@@ -171,6 +171,7 @@ draft: false
 </style>
 <div class="my-mono-font">
   <div>
+    
 [Ссылка на выпуск газеты «Екатеринбургская неделя» № 1 , 5 января 1883 г. на сайте Библиотеки Белинского.](https://elib.uraic.ru/handle/123456789/4988)
 <div style="height: 20px;"></div>
 
