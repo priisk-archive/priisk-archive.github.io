@@ -156,10 +156,21 @@ draft: false
 
 <hr class="line-solid">
 <div style="height: 20px;"></div>
-
 <span class="accent-text">Связанные источники и публикации</span>
 <div style="height: 20px;"></div>
 
+<style>
+  .my-mono-font, .my-mono-font * {
+    font-family: "Courier New", Courier, "Nimbus Mono PS", "Liberation Mono", monospace !important;
+    font-weight: 300 !important; 
+    font-size: 0.95em !important;
+    line-height: 1.5;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+</style>
+<div class="my-mono-font">
+  <div>
 [Ссылка на выпуск газеты «Екатеринбургская неделя» № 1 , 5 января 1883 г. на сайте Библиотеки Белинского.](https://elib.uraic.ru/handle/123456789/4988)
 <div style="height: 20px;"></div>
 
@@ -174,14 +185,13 @@ draft: false
 
 Государственный архив Свердловской области.
 ГАСО. Ф. 18. Оп. 1. Д. 623. 
-План деревни Малая Мостовка Верх-Исетской волости Екатеринбургского уезда (материалы комитета по оказанию помощи беженцам). 1903 г., на 1 листе.
-<div style="height: 20px;"></div>
+План деревни Малая Мостовка Верх-Исетской волости Екатеринбургского уезда (материалы комитета по оказанию помощи беженцам). 1903 г., на 1 листе.</a> </div>
+  </div>
+<div style="height: 17px;"></div>
 
 <hr class="line-solid">
 <div style="height: 20px;"></div>
 
 <span class="accent-text">При подготовке текста этой публикации технологии искусственного интеллекта не использовались.</span>
-
 <div style="height: 20px;"></div>
 <hr class="line-solid">
-
