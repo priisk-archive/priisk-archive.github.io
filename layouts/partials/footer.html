@@ -21,9 +21,21 @@
     </div>
 </footer>
 <script>
-    let theme = localStorage.getItem('pref-theme') || 'auto';
-    if (theme === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        theme = 'dark';
+    // Этот код ожидает клик по кнопке переключения темы
+    const themeButton = document.getElementById("theme-toggle");
+    
+    // Проверяем, существует ли кнопка на странице, чтобы не было ошибок
+    if (themeButton) {
+        themeButton.addEventListener("click", () => {
+            // Если сейчас тёмная тема — переключаем на светлую
+            if (document.body.className.includes("dark")) {
+                document.body.classList.remove('dark');
+                localStorage.setItem("pref-theme", 'light');
+            } else {
+                // Иначе включаем тёмную
+                document.body.classList.add('dark');
+                localStorage.setItem("pref-theme", 'dark');
+            }
+        });
     }
-    document.documentElement.dataset.theme = theme;
 </script>
