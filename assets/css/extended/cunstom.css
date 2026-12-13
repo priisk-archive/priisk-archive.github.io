@@ -735,65 +735,13 @@ hr.line-solid {
     font-weight: normal !important;
     font-size: 1rem !important; /* <--- Поменяйте цифру на нужный размер */
 }
-/* Убиваем любые маркеры и точки во всем основном контенте и подвале */
-main ul, 
-main ol, 
-main li,
-.footer ul,
-.footer li,
-.footer-inner,
-.footer-row {
-    list-style: none !important;
-    list-style-type: none !important;
-}
-
-/* Убираем псевдоэлементы (точки), если они нарисованы через CSS */
-main li::before,
-main li::marker,
-.footer::before,
-.footer-inner::before,
-.footer-row::before {
-    content: none !important;
-    display: none !important;
-}
-
-/* Сбрасываем отступы у списков, чтобы ничего не съезжало */
-main ul, main ol, .footer ul {
-    padding-left: 0 !important;
-    margin-left: 0 !important;
-}
-/* Убираем точку, если она является маркером списка */
-.footer .footer-inner::before,
-.footer .footer-inner::after,
-.footer-row::before,
-.footer-row::after {
-    content: "" !important;
-    display: none !important;
-}
-
-/* Делаем подвал блочным, чтобы точка не прилипала */
-.footer-inner {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-}
-/* Убираем все маркеры и точки в основном контенте */
-.main ul, 
-.main ol, 
-.main li,
-.main .post-content li,
-.main .post-content ul {
-    list-style: none !important;
-    list-style-type: none !important;
-}
-
-/* Убираем точки, которые могут быть нарисованы через CSS ::before */
-.main li::before,
-.main li::marker {
-    content: none !important;
-    display: none !important;
-}
-/* Жестко скрываем лишний блок от темы в подвале, который создает точку */
+/* Убираем только пустые теги span, которые создают точку, не трогая контент */
 footer.footer > span {
     display: none !important;
+    font-size: 0 !important;
+    line-height: 0 !important;
+    height: 0 !important;
+    width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
 }
