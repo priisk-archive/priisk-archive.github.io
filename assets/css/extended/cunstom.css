@@ -732,9 +732,6 @@ hr.line-solid {
 /* Акцентный цвет для выделенной строки в тексте */
 .accent-text {
     color: var(--accent-text) !important;
-    font-weight: normal !important; /* Принудительно убираем жирность */
-}
-/* Размер шрифта как у предисловия */
-.desc-text {
-    font-size: 1rem !important;
+    font-weight: normal !important;
+    font-size: 1rem !important; /* <--- Поменяйте цифру на нужный размер */
 }
