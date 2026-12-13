@@ -53,12 +53,22 @@ draft: false
 <span class="accent-text">Связанные источники и публикации</span>
 <div style="height: 20px;"></div>
 
+<div style="height: 17px;"></div>
+<style>
+  .my-mono-font, .my-mono-font * {
+    font-family: "Courier New", Courier, "Nimbus Mono PS", "Liberation Mono", monospace !important;
+    font-weight: 300 !important; 
+    font-size: 0.95em !important;
+    line-height: 1.5;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+</style>
 <div class="my-mono-font">
   <div>
     <a href="https://archives.gov.ru/documents/methodics/2022-recommendations-publikation.shtml" target="_blank" rel="noopener">«Методические рекомендации по публикации архивных документов в печатном виде» (Росархив, ВНИИДАД. – М., 2022) на сайте Федерального архивного агентства.</a>
-  </div>
 </div>
-<div style="height: 20px;"></div>
+<div style="height: 17px;"></div>
 
 <hr class="line-solid">
 <div style="height: 20px;"></div>
