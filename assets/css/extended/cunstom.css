@@ -735,7 +735,3 @@ hr.line-solid {
     font-weight: normal !important;
     font-size: 1rem !important; /* <--- Поменяйте цифру на нужный размер */
 }
-/* Прячем ТОЛЬКО первый span в подвале, который создает точку */
-footer.footer > span:first-child {
-    display: none !important;
-}
