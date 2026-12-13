@@ -734,3 +734,7 @@ hr.line-solid {
     color: var(--accent-text) !important;
     font-weight: normal !important; /* Принудительно убираем жирность */
 }
+/* Размер шрифта как у предисловия */
+.desc-text {
+    font-size: 1rem !important;
+}
