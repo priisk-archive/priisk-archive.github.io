@@ -54,7 +54,9 @@ draft: false
 <div style="height: 20px;"></div>
 
 <div class="my-mono-font">
-  <div>[«Методические рекомендации по публикации архивных документов в печатном виде» (Росархив, ВНИИДАД. – М., 2022) на сайте Федерального архивного агентства.](https:////archives.gov.ru/documents/methodics/2022-recommendations-publikation.shtml)</div>
+  <div>
+    <a href="https://archives.gov.ru/documents/methodics/2022-recommendations-publikation.shtml" target="_blank" rel="noopener">«Методические рекомендации по публикации архивных документов в печатном виде» (Росархив, ВНИИДАД. – М., 2022) на сайте Федерального архивного агентства.</a>
+  </div>
 </div>
 <div style="height: 20px;"></div>
 
