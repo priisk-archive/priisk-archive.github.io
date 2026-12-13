@@ -12,6 +12,10 @@ defaultContentLanguage = "ru"
 [params.assets]
   disableFingerprinting = true
 
+  [params.homeInfoParams]
+  Title = "Пріискъ"
+  Content = "Вольная коллекция исторических записей"
+
   [[params.socialIcons]]
   name = "vk"
   url = "https://vk.com/apriisk"
