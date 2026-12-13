@@ -762,3 +762,18 @@ main ul, main ol, .footer ul {
     padding-left: 0 !important;
     margin-left: 0 !important;
 }
+/* Убираем точку, если она является маркером списка */
+.footer .footer-inner::before,
+.footer .footer-inner::after,
+.footer-row::before,
+.footer-row::after {
+    content: "" !important;
+    display: none !important;
+}
+
+/* Делаем подвал блочным, чтобы точка не прилипала */
+.footer-inner {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+}
