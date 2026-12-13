@@ -1,1 +1,8 @@
-
+<footer class="footer">
+    <div class="footer-inner">
+        <div style="text-align: center; font-size: 0.95rem;">
+            <p style="margin: 0;">E-mail: apriisk@yandex.ru</p>
+            <p style="margin: 0;">&copy; {{ now.Year }} {{ site.Title }}</p>
+        </div>
+    </div>
+</footer
